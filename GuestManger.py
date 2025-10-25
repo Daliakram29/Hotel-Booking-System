@@ -1,4 +1,4 @@
-class GuestManager:
+class GuestManager:#stores many guests
     def __init__(self):
         self.guests=[]
 
