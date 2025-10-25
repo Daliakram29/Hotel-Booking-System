@@ -18,5 +18,5 @@ class RoomManager:
         room = self.find_room_by_number(number)
         if room:
             room.status = new_status
-
-
+            return room
+        return None
