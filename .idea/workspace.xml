@@ -5,8 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="37788696-5b0a-465b-a976-fab42f0a6c23" name="Changes" comment="feat: add GuestManager, Room, and RoomManger classes">
+      <change afterPath="$PROJECT_DIR$/Reservation.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/RoomeManager.py" beforeDir="false" afterPath="$PROJECT_DIR$/RoomeManager.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
