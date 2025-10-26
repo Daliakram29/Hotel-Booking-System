@@ -4,10 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="37788696-5b0a-465b-a976-fab42f0a6c23" name="Changes" comment="feat: add GuestManager, Room, and RoomManger classes">
-      <change afterPath="$PROJECT_DIR$/Reservation.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-    </list>
+    <list default="true" id="37788696-5b0a-465b-a976-fab42f0a6c23" name="Changes" comment="feat: add Reservation class with status and payment logic" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -83,12 +80,21 @@
       <option name="project" value="LOCAL" />
       <updated>1761382474952</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="feat: add Reservation class with status and payment logic">
+      <option name="closed" value="true" />
+      <created>1761479951087</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1761479951087</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="feat: add GuestManager classes and basic structure" />
     <MESSAGE value="feat: add GuestManager, Room, and RoomManger classes" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat: add GuestManager, Room, and RoomManger classes" />
+    <MESSAGE value="feat: add Reservation class with status and payment logic" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: add Reservation class with status and payment logic" />
   </component>
 </project>
