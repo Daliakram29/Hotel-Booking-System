@@ -4,7 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="37788696-5b0a-465b-a976-fab42f0a6c23" name="Changes" comment="feat: add Reservation class with status and payment logic" />
+    <list default="true" id="37788696-5b0a-465b-a976-fab42f0a6c23" name="Changes" comment="feat: add ReservationManager.py class">
+      <change afterPath="$PROJECT_DIR$/Payment.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Reservation.py" beforeDir="false" afterPath="$PROJECT_DIR$/Reservation.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -88,13 +92,30 @@
       <option name="project" value="LOCAL" />
       <updated>1761479951087</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="feat: add Reservation class with status and payment logic">
+      <option name="closed" value="true" />
+      <created>1761480428199</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1761480428199</updated>
+    </task>
+    <task id="LOCAL-00005" summary="feat: add ReservationManager.py class">
+      <option name="closed" value="true" />
+      <created>1761914235267</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1761914235267</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="feat: add GuestManager classes and basic structure" />
     <MESSAGE value="feat: add GuestManager, Room, and RoomManger classes" />
     <MESSAGE value="feat: add Reservation class with status and payment logic" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat: add Reservation class with status and payment logic" />
+    <MESSAGE value="feat: add ReservationManager.py class" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: add ReservationManager.py class" />
   </component>
 </project>

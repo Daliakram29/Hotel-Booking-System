@@ -10,11 +10,11 @@ class Reservation:
     def nights(self):
         return (self.check_out_date - self.check_in_date).days
 
-    def total_price(self, room):
+    def total_price(self):
         return self.nights() * self.room.price
 
 
-    def payment_status(self, room):
+    def payment_status(self):
         total = self.total_price()
         if self.amount_paid == 0:
             return "unpaid"
