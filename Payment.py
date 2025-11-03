@@ -15,7 +15,7 @@ class Payment:
         self.amount ==amount
         self.status = "paid"
         self.date= date.today()
-        self.reservation.payment.append(self) #update the reservation automatically
+        self.reservation.payments.append(self) #update the reservation automatically
 
 
     def refund_payment(self):
