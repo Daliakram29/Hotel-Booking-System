@@ -6,6 +6,7 @@ class Reservation:
         self.check_out_date = check_out_date
         self.status = status
         self.amount_paid = amount_paid
+        self.payments = []
 
     def nights(self):
         return (self.check_out_date - self.check_in_date).days
@@ -16,9 +17,10 @@ class Reservation:
 
     def payment_status(self):
         total = self.total_price()
-        if self.amount_paid == 0:
+        paid = self.get_total_paid()
+        if paid == 0:
             return "unpaid"
-        elif self. amount_paid < total:
+        elif paid < total:
             return "partial"
         else:
             return "paid"
@@ -43,13 +45,30 @@ class Reservation:
         else:
             raise ValueError(f"Cannot cancel reservation with status: {self.status}")
 
+    def get_total_paid(self):
+        total=0
+        for payment in self.payments:
+            if payment.status == "paid":
+                total += payment.amount
+        return total
+
+    def get_balance(self):
+        balance =self.total_price() - self.get_total_paid()
+        if balance <0 :
+            return 0
+        return balance #if there's a refund or a double payment, it wouldn't show a negative number
+
+    def is_fully_paid(self):
+        return self.get_total_paid() >= self.total_price()  #return True if total paid is greater than or equal to total price; otherwise, return False :)
+
+
+
+
 
     def __str__(self):
         return(
             f"Reservation for {self.guest.name} in Room: {self.room.number}\n"
             f"From {self.check_in_date} to {self.check_out_date}\n"
-            f"Status: {self.status}, Payment: {self.payment_status()}, Paid: {self.amount_paid}/{self.total_price()}" #how much the guest has paid/the total amount
-
-
+            f"Status: {self.status}, Payment: {self.payment_status()}, Paid: {self.get_total_paid()}/{self.total_price()}" #how much the guest has paid/the total amount
 
         )
